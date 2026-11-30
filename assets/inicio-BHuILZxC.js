@@ -1,1 +1,0 @@
-import{ut as e}from"./index-DRm_RN8R.js";var t=e();function n(){return(0,t.jsx)(`div`,{})}export{n as default};
